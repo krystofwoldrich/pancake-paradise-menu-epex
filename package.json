@@ -1,0 +1,17 @@
+{
+  "name": "template",
+  "main": "./index.js",
+  "version": "1.0.0",
+  "scripts": {
+    "prebuild": "expo prebuild --template ../expo-template-bare-minimum-55.0.14.tgz"
+  },
+  "dependencies": {
+    "expo": "~55.0.5",
+    "expo-build-properties": "~55.0.9",
+    "expo-font": "~55.0.4",
+    "expo-splash-screen": "~55.0.10",
+    "react": "19.2.0",
+    "react-native": "0.83.2"
+  },
+  "private": true
+}

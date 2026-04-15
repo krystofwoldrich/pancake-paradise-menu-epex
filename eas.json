@@ -1,0 +1,42 @@
+{
+  "cli": {
+    "version": ">= 16.3.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "base": {
+      "env": {
+        "EAS_BUILD_DISABLE_EXPO_DOCTOR_STEP": "1",
+        "EAS_BUILD_DISABLE_BUNDLE_JAVASCRIPT_STEP": "1",
+        "DEBUG_INFORMATION_FORMAT": "dwarf",
+        "COMPILER_INDEX_STORE_ENABLE": "NO",
+        "COMPRESS_PNG_FILES": "NO"
+      }
+    },
+    "development": {
+      "extends": "base",
+      "developmentClient": true,
+      "ios": {
+        "simulator": true
+      }
+    },
+    "preview": {
+      "extends": "base",
+      "distribution": "store"
+    },
+    "production": {
+      "extends": "base",
+      "distribution": "store",
+      "autoIncrement": true
+    },
+    "production-simulator": {
+      "extends": "base",
+      "ios": {
+        "simulator": true
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

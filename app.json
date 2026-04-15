@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "acme",
+    "icon": "https://agent.expo.dev/static/icon.png",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  }
+}
