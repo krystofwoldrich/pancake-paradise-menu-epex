@@ -1,16 +1,22 @@
 {
   "expo": {
+    "name": "De Pannenkoek",
     "version": "1.0.0",
     "orientation": "portrait",
-    "scheme": "acme",
-    "icon": "https://agent.expo.dev/static/icon.png",
+    "scheme": "depannenkoek",
+    "icon": "https://storage.googleapis.com/expo-agent-images-production/production/2ce29bd6-63ff-4315-b4d5-1681b7e278e4/019d91f5-ec46-7b31-b492-2333d43d1233/83d56c96-e71a-46ba-8a40-3b334b379d9a",
+    "owner": "expo-ci",
     "userInterfaceStyle": "automatic",
-    "android": {
-      "predictiveBackGestureEnabled": false
-    },
     "platforms": [
-      "ios",
-      "android"
-    ]
+      "ios"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.krystofwoldrich.de-pannenkoek"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a29fabd5-02ad-4c81-aa39-50dfa55927e3"
+      }
+    }
   }
 }
